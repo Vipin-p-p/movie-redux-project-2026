@@ -8,7 +8,7 @@ function Footer() {
         <div className="container-fluid text-light p-5 mt-5" style={{ backgroundColor: '#151515' }}>
             <div className="row">
                 <div className="col-lg-5">
-                    <h3 className="text-danger fw-bold"><FaFilm /> CINEBOOK</h3>
+                    <h3 className="text-danger fw-bold"><FaFilm />CINEBOOK</h3>
                     <p> Your favourite movies, your favourite seats. Book your cinema experience with CineBook.</p>
                 </div>
                 <div className="col-lg-3">

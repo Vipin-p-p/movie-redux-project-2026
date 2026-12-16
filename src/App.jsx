@@ -20,9 +20,9 @@ function App() {
       <Header />
       <Routes>
         <Route path="/" element={<Home />} />
-        <Route path="/movies/:id" element={<View />} />
+        <Route path="/view/:id" element={<View />} />
         <Route path="/wishlist" element={<Wishlist />} />
-        <Route path="/booking/:id" element={<SeatSelection />} />
+        <Route path="/seats/:id" element={<SeatSelection />} />
         <Route path="/my-bookings" element={<MyBookings />} />
         <Route path="/*" element={<PagesNotFound />} />
       </Routes>
