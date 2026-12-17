@@ -52,5 +52,4 @@ const movieSlice = createSlice({
 });
 
 export const { searchMovie } = movieSlice.actions;
-
 export default movieSlice.reducer;

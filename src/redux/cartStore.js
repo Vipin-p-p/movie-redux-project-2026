@@ -12,7 +12,6 @@ const cartStore = configureStore({
         bookingReducer: bookingSlice
 
     }
-
 });
 
 export default cartStore;

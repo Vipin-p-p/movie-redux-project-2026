@@ -21,7 +21,6 @@ function Home() {
   }, [dispatch]);
 
   return (
-
     <>
       <Header insideproduct  />
       <div className="container" style={{ marginTop: "100px" }}>

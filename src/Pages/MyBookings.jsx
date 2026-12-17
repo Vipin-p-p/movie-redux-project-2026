@@ -52,9 +52,7 @@ function MyBookings() {
         }
 
       </div>
-
     </>
-
   );
 
 }

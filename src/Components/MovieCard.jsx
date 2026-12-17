@@ -8,7 +8,6 @@ function MovieCard({ movie }) {
     const image = movie.posterURL ||  movie.posterUrl ||  movie.image;
 
     return (
-
         <Card className="h-100 shadow">
             <Card.Img variant="top" src={image} alt={movie.title} style={{ height: "300px", objectFit: "cover" }} />
             <Card.Body className="text-center">
