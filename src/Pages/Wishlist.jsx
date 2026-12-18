@@ -10,7 +10,6 @@ function Wishlist() {
   const dispatch = useDispatch();
 
   return (
-
     <>
       <Header />
       <div className="container my-5 pt-5">
