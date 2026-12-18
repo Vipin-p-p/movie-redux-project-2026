@@ -6,7 +6,6 @@ export const getAllMovies = createAsyncThunk("movies/getAllMovies", async () => 
 
     return result.data;
 });
-
 const movieSlice = createSlice({
     name: "movies",
 

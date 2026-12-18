@@ -13,7 +13,7 @@ function MovieCard({ movie }) {
             <Card.Body className="text-center">
                 <Card.Title>{movie.title}</Card.Title>
                 <Link to={`/view/${movie.id}`}>
-                    <Button variant="danger" className="w-100"> View Details</Button>
+                    <Button variant="danger" className="w-100">View Details</Button>
                 </Link>
             </Card.Body>
         </Card>

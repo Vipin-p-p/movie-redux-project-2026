@@ -12,6 +12,7 @@ function MyBookings() {
       <Header />
       <div className="container my-5 pt-5">
         <h2 className="fw-bold mb-4">My Bookings</h2>
+        
         {
           allBookings.length > 0 ?
             <div className="table-responsive">

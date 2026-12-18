@@ -27,8 +27,8 @@ function Home() {
         <div className="bg-dark text-white text-center p-5 rounded mb-5">
           <h1 className="fw-bold text-danger">Welcome to CineBook </h1>
           <p className="lead">  Book your favourite movies and enjoy the big screen experience. </p>
-
         </div>
+        
         <h2 className="fw-bold mb-4">Explore Movies</h2>
         {loading ?
           <h4 className="text-center">Loading Movies...</h4>

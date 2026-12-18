@@ -36,6 +36,5 @@ const bookingSlice = createSlice({
     }
 });
 
-
 export const { selectSeat, addBooking, removeBooking } = bookingSlice.actions;
 export default bookingSlice.reducer;

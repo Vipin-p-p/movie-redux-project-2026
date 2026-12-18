@@ -46,7 +46,6 @@ function SeatSelection() {
         return <div className="container mt-5">Movie not found. Go back and select a movie.</div>;
 
     }
-
     return (
         <>
             <Header />

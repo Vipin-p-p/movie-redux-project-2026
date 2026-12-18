@@ -91,7 +91,7 @@ function Header({ insideproduct }) {
                                 {userWishlist?.length}
                             </Badge></Link>
                         <Link to="/my-bookings" className="text-light text-decoration-none fw-bold ms-4 mt-2">
-                            <FaTicketAlt /> My Bookings</Link>
+                            <FaTicketAlt />My Bookings</Link>
                     </Nav>
                 </Navbar.Collapse>
             </Container>

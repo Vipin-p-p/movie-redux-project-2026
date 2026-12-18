@@ -28,7 +28,7 @@ function Footer() {
             </div>
             <hr />
             <div className="text-center">
-                <p>Copyright © 2026 CineBook. All Rights Reserved.</p>
+                <p>Copyright © 2026 CineBook . All Rights Reserved.</p>
             </div>
         </div>
 
