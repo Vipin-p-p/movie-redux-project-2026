@@ -14,5 +14,5 @@ const cartStore = configureStore({
     }
 });
 
-export default cartStore;
+export default cartStore
 
