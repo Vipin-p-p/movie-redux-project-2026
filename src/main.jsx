@@ -5,7 +5,7 @@ import App from './App.jsx'
 import { BrowserRouter } from 'react-router-dom'
 import '/bootstrap.min.css'
 import { Provider } from 'react-redux'
-import cartStore from './redux/CartStore.js'
+import cartStore from './redux/cartStore.js'
 
 
 
